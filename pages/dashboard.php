@@ -8,6 +8,8 @@ error_reporting(E_ALL);
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
+  
+
 
 // Ensure the user is logged in
 if (!isset($_SESSION['username'])) {

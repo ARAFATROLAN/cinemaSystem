@@ -10,6 +10,8 @@ require '../includes/phpmailer/src/Exception.php';
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
+
+
 $message = "";
 $resend_link = "";
 
